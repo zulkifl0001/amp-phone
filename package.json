@@ -1,0 +1,29 @@
+{
+  "name": "amphoneapp-monorepo",
+  "private": true,
+  "workspaces": [
+    "app",
+    "server"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.cjs",
+    "typecheck": "tsc --noEmit -p app/tsconfig.json && tsc --noEmit -p server/tsconfig.json",
+    "dev": "concurrently --names \"server,app\" --prefix-colors \"cyan,magenta\" \"npm run dev --workspace=server\" \"npm run start --workspace=app\"",
+    "dev:tunnel": "concurrently --names \"server,app\" --prefix-colors \"cyan,magenta\" \"npm run dev --workspace=server\" \"npm run tunnel --workspace=app\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "expo": "~57.0.23",
+    "expo-router": "~57.0.21",
+    "typescript": "~5.9.3"
+  },
+  "overrides": {
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "react-native": "0.86.3",
+    "react-native-svg": "15.15.4",
+    "react-native-gesture-handler": "~2.32.0",
+    "react-native-reanimated": "4.5.1",
+    "react-native-worklets": "0.10.1"
+  }
+}

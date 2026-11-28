@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "AmpPhone",
+    "slug": "amphoneapp",
+    "version": "1.0.0",
+    "scheme": "amphoneapp",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.amphoneapp.app"
+    },
+    "android": {
+      "package": "com.amphoneapp.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#0a0a0a",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "ac8a1f1f-5609-4418-97b3-fa252b667306"
+      }
+    },
+    "owner": "zulkifl"
+  }
+}

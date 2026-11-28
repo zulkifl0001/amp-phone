@@ -1,0 +1,14 @@
+{
+  "name": "test-sync",
+  "version": "1.0.0",
+  "description": "Timing sync test harness — validates NTP handshake + scheduled-start accuracy",
+  "scripts": {
+    "server": "node server.js",
+    "client": "node client.js"
+  },
+  "dependencies": {
+    "localtunnel": "^2.0.2",
+    "socket.io": "^4.7.5",
+    "socket.io-client": "^4.7.5"
+  }
+}
